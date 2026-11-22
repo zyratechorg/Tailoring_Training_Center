@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    Velora — ULTRA-PREMIUM FASHION ACADEMY DESIGN SYSTEM
    Palette:
    - Primary (Deep Burgundy): #702D45
@@ -120,8 +120,10 @@ p {
 }
 
 .hero-dark .highlight-italic,
+.page-hero .highlight-italic,
+.section-burgundy .highlight-italic,
 .bg-burgundy .highlight-italic {
-  color: var(--accent);
+  color: #F3D185 !important;
 }
 
 a {
@@ -536,7 +538,7 @@ img {
   }
 
   .header-cta-group {
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 
   .mobile-menu-toggle {
@@ -676,8 +678,12 @@ img {
   color: #FFFFFF !important;
 }
 
+.section-burgundy .highlight-italic {
+  color: #F3D185 !important;
+}
+
 .section-burgundy p {
-  color: rgba(250, 247, 242, 0.92) !important;
+  color: #FAF7F2 !important;
 }
 
 .section-header {
@@ -1268,12 +1274,49 @@ img {
   background-color: var(--card-bg);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
-  padding: 1.85rem;
+  padding: clamp(1.25rem, 2.2vw, 1.85rem);
   box-shadow: var(--shadow-xs);
   height: 100%;
   transition: var(--transition-base);
   position: relative;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.batch-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.batch-card-desc {
+  flex-grow: 1;
+  margin-bottom: 1.15rem;
+}
+
+.batch-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 0.65rem;
+  margin-bottom: 1.35rem;
+}
+
+.batch-meta-box {
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.75rem;
+  height: 100%;
+  min-height: 68px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .batch-card::before {
@@ -1309,7 +1352,8 @@ img {
   background-color: var(--card-bg);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
-  overflow: hidden;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   box-shadow: var(--shadow-xs);
 }
 
@@ -1317,6 +1361,7 @@ img {
   width: 100%;
   margin-bottom: 0;
   border-collapse: collapse;
+  table-layout: auto;
 }
 
 .table-editorial thead th {
@@ -1324,18 +1369,82 @@ img {
   color: #FFFFFF;
   font-family: var(--font-heading);
   font-weight: 600;
-  padding: 1.1rem 1.25rem;
+  padding: 0.95rem 0.9rem;
   border: none;
-  font-size: 0.98rem;
-  white-space: nowrap;
+  font-size: 0.92rem;
+  line-height: 1.3;
+  vertical-align: middle;
 }
 
 .table-editorial tbody td {
-  padding: 1.05rem 1.25rem;
+  padding: 0.95rem 0.9rem;
   border-bottom: 1px solid var(--border-color);
   color: var(--text-main);
   vertical-align: middle;
-  font-size: 0.94rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.table-editorial tbody td .placeholder-slot {
+  font-size: 0.78rem;
+  padding: 0.26rem 0.6rem;
+}
+
+/* Tablet & Mobile Responsive Stacked Cards for Comparison Table (<=991.98px) */
+@media (max-width: 991.98px) {
+  .table-editorial-wrap {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .table-editorial,
+  .table-editorial tbody,
+  .table-editorial tr,
+  .table-editorial td {
+    display: block;
+    width: 100%;
+  }
+
+  .table-editorial thead {
+    display: none;
+  }
+
+  .table-editorial tbody tr {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1.15rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow-xs);
+  }
+
+  .table-editorial tbody td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed var(--border-color);
+    text-align: right;
+  }
+
+  .table-editorial tbody td:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    padding-top: 0.85rem;
+  }
+
+  .table-editorial tbody td::before {
+    content: attr(data-label);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--primary);
+    text-align: left;
+    flex-shrink: 0;
+  }
 }
 
 .table-editorial tbody tr:last-child td {
@@ -2412,6 +2521,7 @@ li {
   text-align: center;
 }
 
+[dir="rtl"] .header-cta-group,
 [dir="rtl"] .mobile-menu-toggle {
   margin-left: 0;
   margin-right: auto;
@@ -2477,6 +2587,34 @@ li {
   display: inline-block;
 }
 
+[dir="rtl"] .me-1 {
+  margin-right: 0 !important;
+  margin-left: 0.25rem !important;
+}
+
+[dir="rtl"] .me-2 {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+[dir="rtl"] .ttc-accordion .accordion-button {
+  text-align: right;
+  gap: 1rem;
+}
+
+[dir="rtl"] .ttc-accordion .accordion-button::after {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+.track-card-title {
+  min-height: 2.85rem;
+}
+
+.track-card-desc {
+  flex-grow: 1;
+}
+
 /* ==========================================================================
    17. HOME 2 (ATELIER & BOUTIQUE EDITION) RESPONSIVE ALIGNMENT SYSTEM
    ========================================================================== */
@@ -2532,6 +2670,19 @@ li {
 .home2-hero-primary-img {
   aspect-ratio: 16 / 10;
   overflow: hidden;
+}
+
+.home2-atelier-img-frame {
+  min-height: 360px;
+  max-height: 100%;
+  overflow: hidden;
+  display: flex;
+}
+
+.home2-atelier-img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .home2-hero-secondary-row {

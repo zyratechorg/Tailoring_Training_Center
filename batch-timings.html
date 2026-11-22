@@ -94,12 +94,12 @@
 
       <ul class="mobile-drawer-links">
         <li><a href="index.html" class="mobile-drawer-link"><span>Home</span><i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="home2.html" class="mobile-drawer-link"><span>Home 2 (Atelier View)</span><i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="about.html" class="mobile-drawer-link"><span>About Our Institute</span><i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="courses.html" class="mobile-drawer-link"><span>Training Courses</span><i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="home2.html" class="mobile-drawer-link"><span>Home 2</span><i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="about.html" class="mobile-drawer-link"><span>About</span><i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="courses.html" class="mobile-drawer-link"><span>Courses</span><i class="bi bi-chevron-right"></i></a></li>
         <li><a href="batch-timings.html" class="mobile-drawer-link active"><span>Batch Timings</span><i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="gallery.html" class="mobile-drawer-link"><span>Student Works Gallery</span><i class="bi bi-chevron-right"></i></a></li>
-        <li><a href="contact.html" class="mobile-drawer-link"><span>Contact &amp; Enrollment</span><i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="gallery.html" class="mobile-drawer-link"><span>Gallery</span><i class="bi bi-chevron-right"></i></a></li>
+        <li><a href="contact.html" class="mobile-drawer-link"><span>Contact</span><i class="bi bi-chevron-right"></i></a></li>
       </ul>
     </div>
 
@@ -126,7 +126,7 @@
     <!-- ==================== BATCH TIMINGS HERO ==================== -->
     <section class="page-hero hero-dark">
       <img class="page-hero-bg"
-        src="https://images.unsplash.com/photo-1605289355680-75fb41239154?auto=format&fit=crop&w=1400&q=85"
+        src="assets/images/image copy 19.png"
         alt="Student practicing sewing machine stitching during a scheduled training batch">
       <div class="page-hero-pattern" aria-hidden="true"></div>
 
@@ -175,11 +175,11 @@
           </p>
         </div>
 
-        <div class="row g-4">
+        <div class="row g-4 align-items-stretch">
           <!-- 2. Morning Batch -->
           <div class="col-md-6 reveal-up" id="morning-batch">
             <div class="batch-card">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div class="batch-card-header">
                 <div class="d-flex align-items-center gap-3">
                   <span class="card-icon-badge mb-0"><i class="bi bi-sunrise"></i></span>
                   <div>
@@ -190,41 +190,33 @@
                 <span class="placeholder-slot"><i class="bi bi-clock"></i> [Morning Time Slot Placeholder]</span>
               </div>
 
-              <p>
+              <p class="batch-card-desc">
                 Ideal for homemakers, mothers after school drop-off, and early-rising learners who prefer quiet morning
                 hours for pattern drafting, blouse cutting, and machine practice.
               </p>
 
-              <div class="row g-2 mb-4">
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Training Days</span>
-                    <strong class="small text-dark">[Days Placeholder: e.g., Mon – Fri]</strong>
-                  </div>
+              <div class="batch-meta-grid">
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Training Days</span>
+                  <strong class="small text-dark">[Days: Mon – Fri]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Next Batch Start Date</span>
-                    <strong class="small text-dark">[Batch Date Placeholder]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Next Batch Date</span>
+                  <strong class="small text-dark">[Date Placeholder]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Seat Allocation Status</span>
-                    <strong class="small text-dark">[Seats Placeholder: Confirm via Desk]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Seat Status</span>
+                  <strong class="small text-dark">[Confirm via Desk]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Courses Supported</span>
-                    <strong class="small text-dark">All 8 Tailoring &amp; Aari Modules</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Courses Supported</span>
+                  <strong class="small text-dark">All 8 Modules</strong>
                 </div>
               </div>
 
-              <a href="contact.html?batch=Morning%20Batch#enrollment-form" class="btn-ttc-primary w-100">
+              <a href="contact.html?batch=Morning%20Batch#enrollment-form" class="btn-ttc-primary w-100 mt-auto">
                 <i class="bi bi-calendar-check"></i>
-                <span>Inquire for Morning Batch</span>
+                <span>Inquire Morning Batch</span>
               </a>
             </div>
           </div>
@@ -232,7 +224,7 @@
           <!-- 3. Afternoon Batch -->
           <div class="col-md-6 reveal-up" id="afternoon-batch">
             <div class="batch-card">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div class="batch-card-header">
                 <div class="d-flex align-items-center gap-3">
                   <span class="card-icon-badge mb-0"><i class="bi bi-sun"></i></span>
                   <div>
@@ -243,41 +235,33 @@
                 <span class="placeholder-slot"><i class="bi bi-clock"></i> [Afternoon Time Slot Placeholder]</span>
               </div>
 
-              <p>
+              <p class="batch-card-desc">
                 A relaxed midday window suited for women who have completed their morning household routines and want
                 unhurried, focused practice on saree blouses, chudidhars, and Aari embroidery frames.
               </p>
 
-              <div class="row g-2 mb-4">
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Training Days</span>
-                    <strong class="small text-dark">[Days Placeholder: e.g., Mon – Fri]</strong>
-                  </div>
+              <div class="batch-meta-grid">
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Training Days</span>
+                  <strong class="small text-dark">[Days: Mon – Fri]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Next Batch Start Date</span>
-                    <strong class="small text-dark">[Batch Date Placeholder]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Next Batch Date</span>
+                  <strong class="small text-dark">[Date Placeholder]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Seat Allocation Status</span>
-                    <strong class="small text-dark">[Seats Placeholder: Confirm via Desk]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Seat Status</span>
+                  <strong class="small text-dark">[Confirm via Desk]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Courses Supported</span>
-                    <strong class="small text-dark">All 8 Tailoring &amp; Aari Modules</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Courses Supported</span>
+                  <strong class="small text-dark">All 8 Modules</strong>
                 </div>
               </div>
 
-              <a href="contact.html?batch=Afternoon%20Batch#enrollment-form" class="btn-ttc-primary w-100">
+              <a href="contact.html?batch=Afternoon%20Batch#enrollment-form" class="btn-ttc-primary w-100 mt-auto">
                 <i class="bi bi-calendar-check"></i>
-                <span>Inquire for Afternoon Batch</span>
+                <span>Inquire Afternoon Batch</span>
               </a>
             </div>
           </div>
@@ -285,7 +269,7 @@
           <!-- 4. Evening Batch -->
           <div class="col-md-6 reveal-up" id="evening-batch">
             <div class="batch-card">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div class="batch-card-header">
                 <div class="d-flex align-items-center gap-3">
                   <span class="card-icon-badge mb-0"><i class="bi bi-sunset"></i></span>
                   <div>
@@ -296,41 +280,33 @@
                 <span class="placeholder-slot"><i class="bi bi-clock"></i> [Evening Time Slot Placeholder]</span>
               </div>
 
-              <p>
+              <p class="batch-card-desc">
                 Specially structured for college students, young graduates, and working women looking to build practical
                 dressmaking, pattern drafting, or fashion designing skills after college or office hours.
               </p>
 
-              <div class="row g-2 mb-4">
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Training Days</span>
-                    <strong class="small text-dark">[Days Placeholder: e.g., Mon – Fri]</strong>
-                  </div>
+              <div class="batch-meta-grid">
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Training Days</span>
+                  <strong class="small text-dark">[Days: Mon – Fri]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Next Batch Start Date</span>
-                    <strong class="small text-dark">[Batch Date Placeholder]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Next Batch Date</span>
+                  <strong class="small text-dark">[Date Placeholder]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Seat Allocation Status</span>
-                    <strong class="small text-dark">[Seats Placeholder: Confirm via Desk]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Seat Status</span>
+                  <strong class="small text-dark">[Confirm via Desk]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Courses Supported</span>
-                    <strong class="small text-dark">All 8 Tailoring &amp; Aari Modules</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Courses Supported</span>
+                  <strong class="small text-dark">All 8 Modules</strong>
                 </div>
               </div>
 
-              <a href="contact.html?batch=Evening%20Batch#enrollment-form" class="btn-ttc-primary w-100">
+              <a href="contact.html?batch=Evening%20Batch#enrollment-form" class="btn-ttc-primary w-100 mt-auto">
                 <i class="bi bi-calendar-check"></i>
-                <span>Inquire for Evening Batch</span>
+                <span>Inquire Evening Batch</span>
               </a>
             </div>
           </div>
@@ -338,7 +314,7 @@
           <!-- 5. Weekend Batch -->
           <div class="col-md-6 reveal-up" id="weekend-batch">
             <div class="batch-card">
-              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div class="batch-card-header">
                 <div class="d-flex align-items-center gap-3">
                   <span class="card-icon-badge mb-0"><i class="bi bi-calendar2-heart"></i></span>
                   <div>
@@ -349,41 +325,33 @@
                 <span class="placeholder-slot"><i class="bi bi-clock"></i> [Weekend Time Slot Placeholder]</span>
               </div>
 
-              <p>
+              <p class="batch-card-desc">
                 Extended practical studio sessions for full-time working professionals and out-of-neighborhood learners
                 who prefer intensive hands-on pattern cutting and machine sewing on weekends.
               </p>
 
-              <div class="row g-2 mb-4">
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Training Days</span>
-                    <strong class="small text-dark">[Days Placeholder: Saturday / Sunday]</strong>
-                  </div>
+              <div class="batch-meta-grid">
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Training Days</span>
+                  <strong class="small text-dark">[Sat &amp; Sun]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Next Batch Start Date</span>
-                    <strong class="small text-dark">[Batch Date Placeholder]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Next Batch Date</span>
+                  <strong class="small text-dark">[Date Placeholder]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Seat Allocation Status</span>
-                    <strong class="small text-dark">[Seats Placeholder: Confirm via Desk]</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Seat Status</span>
+                  <strong class="small text-dark">[Confirm via Desk]</strong>
                 </div>
-                <div class="col-sm-6">
-                  <div class="p-2 rounded bg-light border">
-                    <span class="d-block small text-muted">Courses Supported</span>
-                    <strong class="small text-dark">Blouse, Chudidhar, Aari &amp; Basic</strong>
-                  </div>
+                <div class="batch-meta-box">
+                  <span class="d-block small text-muted">Courses Supported</span>
+                  <strong class="small text-dark">All 8 Modules</strong>
                 </div>
               </div>
 
-              <a href="contact.html?batch=Weekend%20Batch#enrollment-form" class="btn-ttc-primary w-100">
+              <a href="contact.html?batch=Weekend%20Batch#enrollment-form" class="btn-ttc-primary w-100 mt-auto">
                 <i class="bi bi-calendar-check"></i>
-                <span>Inquire for Weekend Batch</span>
+                <span>Inquire Weekend Batch</span>
               </a>
             </div>
           </div>
@@ -408,13 +376,13 @@
           </p>
         </div>
 
-        <div class="table-editorial-wrap table-responsive reveal-up">
+        <div class="table-editorial-wrap reveal-up">
           <table class="table-editorial" aria-label="Training Batch Schedule Table">
             <thead>
               <tr>
                 <th scope="col">Batch Category</th>
-                <th scope="col">Session Days Placeholder</th>
-                <th scope="col">Timing Slot Placeholder</th>
+                <th scope="col">Session Days</th>
+                <th scope="col">Timing Slot</th>
                 <th scope="col">Best Suited For</th>
                 <th scope="col">Seat &amp; Machine Status</th>
                 <th scope="col">Action</th>
@@ -422,36 +390,36 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Morning Batch</strong></td>
-                <td><span class="placeholder-slot">[Days Placeholder]</span></td>
-                <td><span class="placeholder-slot">[Morning Hours Placeholder]</span></td>
-                <td>Homemakers, Beginners, Full Garment Modules</td>
-                <td><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
-                <td><a href="contact.html?batch=Morning%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
+                <td data-label="Batch Category"><strong>Morning Batch</strong></td>
+                <td data-label="Session Days"><span class="placeholder-slot">[Days Placeholder]</span></td>
+                <td data-label="Timing Slot"><span class="placeholder-slot">[Morning Hours Placeholder]</span></td>
+                <td data-label="Best Suited For">Homemakers, Beginners, Full Garment Modules</td>
+                <td data-label="Seat Status"><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
+                <td data-label="Action"><a href="contact.html?batch=Morning%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
               </tr>
               <tr>
-                <td><strong>Afternoon Batch</strong></td>
-                <td><span class="placeholder-slot">[Days Placeholder]</span></td>
-                <td><span class="placeholder-slot">[Afternoon Hours Placeholder]</span></td>
-                <td>Homemakers, Blouse &amp; Aari Embroidery Learners</td>
-                <td><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
-                <td><a href="contact.html?batch=Afternoon%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
+                <td data-label="Batch Category"><strong>Afternoon Batch</strong></td>
+                <td data-label="Session Days"><span class="placeholder-slot">[Days Placeholder]</span></td>
+                <td data-label="Timing Slot"><span class="placeholder-slot">[Afternoon Hours Placeholder]</span></td>
+                <td data-label="Best Suited For">Homemakers, Blouse &amp; Aari Embroidery Learners</td>
+                <td data-label="Seat Status"><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
+                <td data-label="Action"><a href="contact.html?batch=Afternoon%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
               </tr>
               <tr>
-                <td><strong>Evening Batch</strong></td>
-                <td><span class="placeholder-slot">[Days Placeholder]</span></td>
-                <td><span class="placeholder-slot">[Evening Hours Placeholder]</span></td>
-                <td>College Students, Young Designers, Working Women</td>
-                <td><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
-                <td><a href="contact.html?batch=Evening%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
+                <td data-label="Batch Category"><strong>Evening Batch</strong></td>
+                <td data-label="Session Days"><span class="placeholder-slot">[Days Placeholder]</span></td>
+                <td data-label="Timing Slot"><span class="placeholder-slot">[Evening Hours Placeholder]</span></td>
+                <td data-label="Best Suited For">College Students, Young Designers, Working Women</td>
+                <td data-label="Seat Status"><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
+                <td data-label="Action"><a href="contact.html?batch=Evening%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
               </tr>
               <tr>
-                <td><strong>Weekend Batch</strong></td>
-                <td><span class="placeholder-slot">[Weekend Days Placeholder]</span></td>
-                <td><span class="placeholder-slot">[Weekend Hours Placeholder]</span></td>
-                <td>Working Professionals &amp; Intensive Practice</td>
-                <td><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
-                <td><a href="contact.html?batch=Weekend%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
+                <td data-label="Batch Category"><strong>Weekend Batch</strong></td>
+                <td data-label="Session Days"><span class="placeholder-slot">[Weekend Days Placeholder]</span></td>
+                <td data-label="Timing Slot"><span class="placeholder-slot">[Weekend Hours Placeholder]</span></td>
+                <td data-label="Best Suited For">Working Professionals &amp; Intensive Practice</td>
+                <td data-label="Seat Status"><span class="placeholder-slot">[Confirm Seat Availability]</span></td>
+                <td data-label="Action"><a href="contact.html?batch=Weekend%20Batch#enrollment-form" class="btn-ttc-primary btn-sm-ttc">Request Slot</a></td>
               </tr>
             </tbody>
           </table>
@@ -466,7 +434,7 @@
           <div class="col-lg-6 reveal-up">
             <div class="stitch-frame">
               <img
-                src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=85"
+                src="assets/images/image copy 21.png"
                 alt="Tailoring workbench prepared for flexible student learning sessions"
                 loading="lazy">
             </div>
